@@ -1,0 +1,122 @@
+<mxfile host="app.diagrams.net" modified="2026-11-27T16:25:00.000Z" agent="Antigravity" version="24.7.0">
+  <diagram id="h1-1-ross-togaf" name="Hình 1.1 - Kết hợp Ross-Weill và TOGAF ADM">
+    <mxGraphModel dx="1220" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="660" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- TẦNG 1: ROSS - WEILL - ROBERTSON -->
+        <mxCell id="g1" value="TẦNG CHIẾN LƯỢC: KHUNG ROSS – WEILL – ROBERTSON (Trả lời: Tại sao? &amp; Cái gì?)" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=1.5;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="1100" height="145" as="geometry" />
+        </mxCell>
+
+        <mxCell id="r1" value="&lt;b&gt;Trụ cột 1: Mô hình vận hành&lt;/b&gt;&lt;br&gt;&lt;i&gt;(Operating Model)&lt;/i&gt;&lt;br&gt;Chẩn đoán hiện trạng 3 miền cát cứ &amp; chọn mô hình mục tiêu cho Ánh Kim" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;fillColor=#EAEAEA;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="310" height="85" as="geometry" />
+        </mxCell>
+
+        <mxCell id="r2" value="&lt;b&gt;Trụ cột 2: Kiến trúc doanh nghiệp&lt;/b&gt;&lt;br&gt;&lt;i&gt;(Core Diagram &amp; 4 Giai đoạn trưởng thành)&lt;/i&gt;&lt;br&gt;Sơ đồ lõi 1 trang làm ngôn ngữ chung &amp; nguyên tắc không nhảy cóc ERP" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;fillColor=#EAEAEA;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="425" y="60" width="310" height="85" as="geometry" />
+        </mxCell>
+
+        <mxCell id="r3" value="&lt;b&gt;Trụ cột 3: Mô hình cam kết IT&lt;/b&gt;&lt;br&gt;&lt;i&gt;(IT Engagement Model)&lt;/i&gt;&lt;br&gt;Điều hành IT, kiểm soát mua phần mềm &amp;lt;500tr, cổng tuân thủ &amp; quản trị AI" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;fillColor=#EAEAEA;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="790" y="60" width="310" height="85" as="geometry" />
+        </mxCell>
+
+        <!-- TẦNG 2: TOGAF ADM -->
+        <mxCell id="g2" value="TẦNG QUY TRÌNH: CHU TRÌNH PHÁT TRIỂN KIẾN TRÚC TOGAF ADM ĐÃ TINH CHỈNH (Trả lời: Như thế nào?)" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="30" y="220" width="1100" height="230" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p0" value="&lt;b&gt;Sơ bộ&lt;/b&gt;&lt;br&gt;(Chương 1)&lt;br&gt;Phạm vi, 6+ NT,&lt;br&gt;Tailoring ADM" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=11.5;fillColor=#F5F5F5;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="50" y="275" width="130" height="95" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pa" value="&lt;b&gt;Pha A&lt;/b&gt;&lt;br&gt;(Chương 2)&lt;br&gt;Tầm nhìn 1 trang,&lt;br&gt;Sơ đồ lõi" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=11.5;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="205" y="275" width="130" height="95" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pb" value="&lt;b&gt;Pha B&lt;/b&gt;&lt;br&gt;(Chương 3)&lt;br&gt;Nghiệp vụ:&lt;br&gt;Cửa hàng chuẩn" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=11.5;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="275" width="130" height="95" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pc" value="&lt;b&gt;Pha C&lt;/b&gt;&lt;br&gt;(Chương 4)&lt;br&gt;MDM 41k→18k,&lt;br&gt;Tồn kho real-time" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=11.5;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="515" y="275" width="130" height="95" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pd" value="&lt;b&gt;Pha D&lt;/b&gt;&lt;br&gt;(Chương 5)&lt;br&gt;Công nghệ:&lt;br&gt;Gói IT 30 ngày" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=11.5;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="670" y="275" width="130" height="95" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pef" value="&lt;b&gt;Pha E – F&lt;/b&gt;&lt;br&gt;(Chương 6)&lt;br&gt;Kiến trúc chuyển tiếp,&lt;br&gt;Lộ trình 12 quý" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=11.5;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="825" y="275" width="135" height="95" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pgh" value="&lt;b&gt;Pha G – H&lt;/b&gt;&lt;br&gt;(Chương 7)&lt;br&gt;Hội đồng EA,&lt;br&gt;Hợp đồng &amp; AI" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=11.5;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="985" y="275" width="125" height="95" as="geometry" />
+        </mxCell>
+
+        <!-- VÒNG PHẢN HỒI PHA H -> PHA A -->
+        <mxCell id="fb" value="Đánh giá sau triển khai &amp; kích hoạt vòng ADM mới (M&amp;A mới, thay đổi AI/pháp lý)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;dashed=1;html=1;strokeColor=#000000;endArrow=classic;fontFamily=Times New Roman;fontSize=11;verticalAlign=top;" edge="1" parent="1" source="pgh" target="pa">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1047" y="425" />
+              <mxPoint x="270" y="425" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- QUẢN LÝ YÊU CẦU TRUNG TÂM -->
+        <mxCell id="req" value="&lt;b&gt;QUẢN LÝ YÊU CẦU TRUNG TÂM (Requirements Management)&lt;/b&gt;&lt;br&gt;Tiếp nhận, thẩm định và truy vết liên tục [REQ-01 → REQ-09] xuyên suốt mọi pha ADM (tương thích lặp 3 cấp độ)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;fillColor=#EAEAEA;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="150" y="505" width="860" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- MŨI TÊN NGANG ADM -->
+        <mxCell id="e0" style="endArrow=classic;strokeColor=#000000;" edge="1" parent="1" source="p0" target="pa"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e1" style="endArrow=classic;strokeColor=#000000;" edge="1" parent="1" source="pa" target="pb"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="endArrow=classic;strokeColor=#000000;" edge="1" parent="1" source="pb" target="pc"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" style="endArrow=classic;strokeColor=#000000;" edge="1" parent="1" source="pc" target="pd"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" style="endArrow=classic;strokeColor=#000000;" edge="1" parent="1" source="pd" target="pef"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" style="endArrow=classic;strokeColor=#000000;" edge="1" parent="1" source="pef" target="pgh"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- MŨI TÊN TỪ ROSS -> ADM -->
+        <mxCell id="m1" value="Đầu vào tầm nhìn" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeColor=#000000;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=10.5;" edge="1" parent="1" source="r1" target="pa">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="215" y="190" />
+              <mxPoint x="270" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" value="Quy trình lõi &amp; dữ liệu chung" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeColor=#000000;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=10.5;" edge="1" parent="1" source="r2" target="pb">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="190" />
+              <mxPoint x="425" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3" value="Không nhảy cóc" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeColor=#000000;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=10.5;" edge="1" parent="1" source="r2" target="pef">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="190" />
+              <mxPoint x="892" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4" value="Cơ chế quản trị thực thi" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeColor=#000000;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=10.5;" edge="1" parent="1" source="r3" target="pgh">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="945" y="190" />
+              <mxPoint x="1047" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- MŨI TÊN 2 CHIỀU GIỮA QUẢN LÝ YÊU CẦU VÀ ADM -->
+        <mxCell id="q1" value="Tương tác hai chiều liên tục với toàn bộ các pha A – H" style="endArrow=classic;startArrow=classic;strokeColor=#000000;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=11;" edge="1" parent="1" source="req" target="g2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

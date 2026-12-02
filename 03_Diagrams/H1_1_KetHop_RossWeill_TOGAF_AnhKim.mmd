@@ -1,0 +1,35 @@
+flowchart TB
+    subgraph L1["TẦNG CHIẾN LƯỢC: KHUNG ROSS – WEILL – ROBERTSON (Trả lời: Tại sao? & Cái gì?)"]
+        direction LR
+        C1["Trụ cột 1: Mô hình vận hành<br/>(Operating Model)<br/><i>Chẩn đoán 3 miền Ánh Kim</i>"]
+        C2["Trụ cột 2: Kiến trúc doanh nghiệp<br/>(Sơ đồ lõi 1 trang & 4 Giai đoạn)<br/><i>Lộ trình không nhảy cóc</i>"]
+        C3["Trụ cột 3: Mô hình cam kết IT<br/>(IT Engagement Model)<br/><i>Quản trị IT, ngưỡng 500tr, AI</i>"]
+    end
+
+    subgraph L2["TẦNG QUY TRÌNH: CHU TRÌNH TOGAF ADM (Trả lời: Như thế nào?)"]
+        direction LR
+        P0["Sơ bộ<br/>(Ch.1)<br/>Phạm vi · 6+ NT<br/>Tailoring ADM"]
+        PA["Pha A<br/>(Ch.2)<br/>Tầm nhìn 1 trang<br/>Sơ đồ lõi"]
+        PB["Pha B<br/>(Ch.3)<br/>Cửa hàng chuẩn<br/>Quy trình 3 miền"]
+        PC["Pha C<br/>(Ch.4)<br/>MDM 41k→18k<br/>Tồn kho real-time"]
+        PD["Pha D<br/>(Ch.5)<br/>Gói IT 30 ngày<br/>Chuẩn hạ tầng"]
+        PEF["Pha E–F<br/>(Ch.6)<br/>Chuyển tiếp<br/>Lộ trình 12 quý"]
+        PGH["Pha G–H<br/>(Ch.7)<br/>Hội đồng EA<br/>Hợp đồng · AI"]
+
+        P0 --> PA --> PB --> PC --> PD --> PEF --> PGH
+        PGH -.->|"Kích hoạt vòng ADM mới"| PA
+    end
+
+    REQ["TRUNG TÂM QUẢN LÝ YÊU CẦU (Requirements Management)<br/>Truy vết liên tục [REQ-01 → REQ-09] & Xử lý thay đổi (M&A, AI Marketing, Giao 2h)"]
+
+    C1 -->|"Đầu vào chiến lược"| PA
+    C2 -->|"Định hướng quy trình & lộ trình"| PB
+    C2 -->|"Nguyên tắc không nhảy cóc"| PEF
+    C3 -->|"Cơ chế quản trị thực thi"| PGH
+
+    REQ <--> PA
+    REQ <--> PB
+    REQ <--> PC
+    REQ <--> PD
+    REQ <--> PEF
+    REQ <--> PGH

@@ -1,0 +1,9 @@
+# PHỤ LỤC KHAI BÁO SỬ DỤNG CÔNG CỤ AI (BẮT BUỘC)
+
+> **Quy định từ Bộ đề tài (Trang 3–4):** Bắt buộc khai báo đầy đủ công cụ đã dùng, dùng vào việc gì, nhóm đã kiểm chứng và chỉnh sửa những gì (không có phụ lục này báo cáo sẽ không được chấm).
+
+| Phiên | Công cụ AI sử dụng | Mục đích & Nội dung hỗ trợ | Nội dung nhóm đã kiểm chứng, phản biện và chỉnh sửa |
+| :--- | :--- | :--- | :--- |
+| 01 | NotebookLM & Gemini | Hệ thống hóa lý thuyết khung Ross–Weill–Robertson, TOGAF ADM và phân tích cấu trúc yêu cầu Đề tài 02. | Đối chiếu nguyên văn từng định nghĩa, bảng so sánh và số trang với *Giáo trình Kiến trúc Doanh nghiệp* (TS. Trịnh Công Duy, 2026) và tách biệt nguồn bản tóm tắt Bookey của sách Ross–Weill–Robertson để không trích nhầm số trang sách in gốc. |
+| 02 | Google Antigravity + Notion MCP + NotebookLM MCP | Thiết lập workspace dự án, trích xuất nguyên văn Hồ sơ Đề 02 & Barem vào `00_Context_Sources/`, dựng khung mẫu Word A4 chuẩn đồ án Khoa CNTT (thuần trắng – đen, giữ nguyên bìa gốc DUT) và cấu hình bộ nhớ truy vết `01_Shared_Memory/`. | Kiểm tra lại 100% số liệu trích xuất từ `Bo_de_tai_tinh_huong_Kien_truc_doanh_nghiep.pdf`, yêu cầu bỏ màu xanh mặc định sang thuần trắng – đen và căn lề trái cho toàn bộ Heading, bổ sung 3 chi tiết mục còn thiếu (`4.2`, `6.4`, `7.5`) và Phụ lục Biên bản họp nhóm. |
+| 03 | Google Antigravity (`ea-report-architect`, `/humanizer`) + NotebookLM + Notion | Cung cấp Gói Nguyên liệu Chiều sâu, bảng ánh xạ và sơ đồ trắng đen (`Hình 1.1`, `Hình 1.2`) cho **Chương 1 (Mục 1.1 – 1.5: Pha Sơ bộ)**; rà soát đối chiếu tiến độ trực tiếp trên file Word OneDrive. | Nhóm tự đọc, kiểm chứng số trang sách gốc (Chương 1, 2, 5, 7, 10) và tự viết toàn bộ nội dung Chương 1 vào file Word; phát hiện và sửa các lỗi trích nhầm trang/chương, bổ sung `Hệ quả` cho `PR-04`, chuẩn hóa 7 nguyên tắc `PR-01..07`, 8 giả định `ASM-01..08` và bảng bằng chứng `BC-01..08`. |

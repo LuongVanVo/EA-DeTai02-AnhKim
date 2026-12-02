@@ -1,0 +1,41 @@
+flowchart TB
+    subgraph ROSS["TẦNG CHIẾN LƯỢC: ROSS – WEILL – ROBERTSON (Trả lời: Tại sao & Cái gì)"]
+        direction LR
+        R1["Mô hình vận hành<br/>(Operating Model)"]
+        R2["Sơ đồ lõi 1 trang<br/>(Core Diagram)"]
+        R3["4 Giai đoạn trưởng thành<br/>& Nguyên tắc không nhảy cóc"]
+        R4["Mô hình cam kết IT<br/>(IT Engagement Model)"]
+    end
+
+    subgraph TAILOR["ĐIỀU CHỈNH (TAILORING) PHA SƠ BỘ CHO ÁNH KIM (Chưa có CIO)"]
+        direction LR
+        T1["Ban Chỉ đạo EA lâm thời<br/>(TGĐ chủ trì + KTT + TP IT + 3 GĐ miền)"]
+        T2["Tinh gọn tài liệu ADM<br/>(Tập trung 3 nút thắt: Mã hàng – POS – Mở shop 30 ngày)"]
+        T3["Chốt chặn mua sắm 0đ<br/>(Kiểm soát kiến trúc phần mềm < 500tr)"]
+    end
+
+    subgraph ADM["TẦNG QUY TRÌNH: TOGAF ADM ĐÃ TINH CHỈNH (Trả lời: Như thế nào)"]
+        direction TB
+        P0["Pha Sơ bộ (Ch.1)<br/>Phạm vi · 6+ Nguyên tắc · Giả định"]
+        PA["Pha A: Tầm nhìn (Ch.2)<br/>Stakeholder · Tầm nhìn 1 trang"]
+        PB["Pha B: Nghiệp vụ (Ch.3)<br/>Mô hình cửa hàng chuẩn"]
+        PC["Pha C: HTTT (Ch.4)<br/>MDM 41k→18k · Tồn kho real-time"]
+        PD["Pha D: Công nghệ (Ch.5)<br/>Gói IT cửa hàng 30 ngày"]
+        PEF["Pha E–F: Lộ trình (Ch.6)<br/>Kiến trúc chuyển tiếp · 12 quý"]
+        PGH["Pha G–H: Quản trị (Ch.7)<br/>Hội đồng EA · Hợp đồng · Miễn trừ · AI"]
+        REQ(("Quản lý Yêu cầu<br/>[REQ-01..09]<br/>(Trung tâm)"))
+
+        P0 --> PA --> PB --> PC --> PD --> PEF --> PGH
+        PGH -.->|"Kích hoạt vòng mới"| PA
+        REQ <--> PA
+        REQ <--> PB
+        REQ <--> PC
+        REQ <--> PD
+        REQ <--> PEF
+        REQ <--> PGH
+    end
+
+    R1 & R2 -->|"Đầu vào chiến lược"| PA
+    R3 -->|"Ràng buộc thứ tự"| PEF
+    R4 -->|"Cơ chế điều hành"| PGH
+    TAILOR -->|"Thiết lập năng lực ban đầu"| P0
